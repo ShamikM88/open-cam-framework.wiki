@@ -7,6 +7,7 @@
 - [skills](https://github.com/ShamikM88/open-cam-framework/wiki/skills)
 - [skill-design](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design)
 - [financial-model](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model)
+- [formula-register](https://github.com/ShamikM88/open-cam-framework/wiki/formula-register)
 - [glossary](https://github.com/ShamikM88/open-cam-framework/wiki/glossary)
 - [data-model](https://github.com/ShamikM88/open-cam-framework/wiki/data-model)
 - [cli-reference](https://github.com/ShamikM88/open-cam-framework/wiki/cli-reference)
