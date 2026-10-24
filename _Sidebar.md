@@ -18,6 +18,7 @@
 - [AI assurance](https://github.com/ShamikM88/open-cam-framework/wiki/ai-assurance)
 - [Evaluation harness](https://github.com/ShamikM88/open-cam-framework/wiki/evaluation)
 - [Contributing](https://github.com/ShamikM88/open-cam-framework/wiki/contributing)
+- [Agent ledger](https://github.com/ShamikM88/open-cam-framework/wiki/agent-ledger)
 - [Operations runbook](https://github.com/ShamikM88/open-cam-framework/wiki/operations)
 - [Troubleshooting](https://github.com/ShamikM88/open-cam-framework/wiki/troubleshooting)
 - [Design decisions](https://github.com/ShamikM88/open-cam-framework/wiki/decisions)

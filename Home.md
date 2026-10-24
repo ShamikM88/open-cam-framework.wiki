@@ -25,6 +25,7 @@ Claude Code follows when it works in this repository.
 | Judge how far a generated memo can be trusted, and on what evidence | [AI assurance](https://github.com/ShamikM88/open-cam-framework/wiki/ai-assurance) |
 | Understand the local live-model evaluation harness | [Evaluation](https://github.com/ShamikM88/open-cam-framework/wiki/evaluation) |
 | Change the repository: rules, sources of truth, what must stay green | [Contributing](https://github.com/ShamikM88/open-cam-framework/wiki/contributing) |
+| Record or read what an AI agent is doing on the repository: claims, status, outcomes, review findings | [Agent ledger](https://github.com/ShamikM88/open-cam-framework/wiki/agent-ledger) |
 | Maintain it: verify, diagnose CI, triage mutation survivors, handle advisories, check readiness | [Operations runbook](https://github.com/ShamikM88/open-cam-framework/wiki/operations) |
 | Fix an error message or a surprising result | [Troubleshooting](https://github.com/ShamikM88/open-cam-framework/wiki/troubleshooting) |
 | Know why something is the way it is | [Design decisions](https://github.com/ShamikM88/open-cam-framework/wiki/decisions) |
@@ -61,6 +62,7 @@ The pages are listed in reading order: how it works, how to use it, what it prod
 | [ai-assurance.md](https://github.com/ShamikM88/open-cam-framework/wiki/ai-assurance) | What code guarantees, what the tests show, what the prompts only expect, what live evaluation has not shown, what stays with a person |
 | [evaluation.md](https://github.com/ShamikM88/open-cam-framework/wiki/evaluation) | The evaluation harness: what it can and cannot show, reading a result, baselines, cost and safety, how its runner works |
 | [contributing.md](https://github.com/ShamikM88/open-cam-framework/wiki/contributing) | Sources of truth, keeping documentation aligned, synthetic data, confidentiality, testing expectations, state compatibility, snapshots, security review, prompt-change boundaries, pull-request sequencing |
+| [agent-ledger.md](https://github.com/ShamikM88/open-cam-framework/wiki/agent-ledger) | How AI agents record their work on issue #245: the CLAIM, STATUS and OUTCOME entries, evidence marks, finding ids, independent review, and what an entry never contains |
 | [operations.md](https://github.com/ShamikM88/open-cam-framework/wiki/operations) | The maintainer runbook: full-suite verification, the badge, diagnosing CI, coverage and mutation reports, dependencies and advisories, documentation upkeep, live-evaluation boundaries, a readiness checklist |
 | [troubleshooting.md](https://github.com/ShamikM88/open-cam-framework/wiki/troubleshooting) | Error messages, rejection reasons and surprising results, with fixes |
 | [decisions.md](https://github.com/ShamikM88/open-cam-framework/wiki/decisions) | The durable design decisions, each with context, choice, rationale and consequences |
