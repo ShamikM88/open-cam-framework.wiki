@@ -8,6 +8,7 @@
 - [Skill design](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design)
 - [Financial model and policy engine](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model)
 - [Formula register](https://github.com/ShamikM88/open-cam-framework/wiki/formula-register)
+- [Rules register](https://github.com/ShamikM88/open-cam-framework/wiki/rules-register)
 - [Shared glossary](https://github.com/ShamikM88/open-cam-framework/wiki/glossary)
 - [Data model](https://github.com/ShamikM88/open-cam-framework/wiki/data-model)
 - [CLI reference](https://github.com/ShamikM88/open-cam-framework/wiki/cli-reference)

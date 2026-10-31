@@ -52,6 +52,7 @@ The pages are listed in reading order: how it works, how to use it, what it prod
 | [skill-design.md](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design) | Skills: the taxonomy, how they are invoked, why none is input to the Maker or the Checker, the single command-and-skill inventory, the planned first tranche and what is deferred |
 | [financial-model.md](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model) | Financial terms and ratios with worked numbers, N/A and UNRESOLVABLE, covenants, the downside case, what the policy engine decides |
 | [formula-register.md](https://github.com/ShamikM88/open-cam-framework/wiki/formula-register) | The reviewable page of every computed metric: formula, unit, edge rules, implementation reference, basis and status, per stable F-NNN id |
+| [rules-register.md](https://github.com/ShamikM88/open-cam-framework/wiki/rules-register) | The policy-engine and checks rules, source and implementation references, and their test-coverage status by stable R-POL IDs |
 | [glossary.md](https://github.com/ShamikM88/open-cam-framework/wiki/glossary) | Short definitions of abbreviations and terms used in the UK credit workflows |
 | [data-model.md](https://github.com/ShamikM88/open-cam-framework/wiki/data-model) | `state.json`, its keys and versioning, the two raw-figure stores, sources, persisted conventions |
 | [cli-reference.md](https://github.com/ShamikM88/open-cam-framework/wiki/cli-reference) | Every script's usage, flags, output and exit status; the headless pipeline |
