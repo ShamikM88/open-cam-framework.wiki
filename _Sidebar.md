@@ -4,6 +4,7 @@
 - [Architecture](https://github.com/ShamikM88/open-cam-framework/wiki/architecture)
 - [Workflows](https://github.com/ShamikM88/open-cam-framework/wiki/workflows)
 - [Slash command reference](https://github.com/ShamikM88/open-cam-framework/wiki/commands)
+- [Collateral analysis](https://github.com/ShamikM88/open-cam-framework/wiki/collateral)
 - [Skills](https://github.com/ShamikM88/open-cam-framework/wiki/skills)
 - [Skill design](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design)
 - [Financial model and policy engine](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model)

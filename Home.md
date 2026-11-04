@@ -13,6 +13,7 @@ Claude Code follows when it works in this repository.
 | Understand how the pieces fit together, and the difference between running through Claude Code and running the Python scripts | [Architecture](https://github.com/ShamikM88/open-cam-framework/wiki/architecture) |
 | Walk through a deal end to end with worked examples | [Workflows](https://github.com/ShamikM88/open-cam-framework/wiki/workflows) |
 | Look up what a slash command asks for and writes | [Command reference](https://github.com/ShamikM88/open-cam-framework/wiki/commands) |
+| Understand the collateral calculation workflow, its inputs, workbook outputs and policy use | [Collateral analysis](https://github.com/ShamikM88/open-cam-framework/wiki/collateral) |
 | Use the analyst aids (information gaps, evidence audit, reading financials, policy fit, credit challenge and credit-risk review) | [Skills](https://github.com/ShamikM88/open-cam-framework/wiki/skills) |
 | Know what a Claude Code skill may and may not be in this repository, and which are planned | [Skill design](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design) |
 | Understand the figures: ratios, covenants, the policy engine, spreading | [Financial model and policy engine](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model) |
@@ -48,6 +49,7 @@ The pages are listed in reading order: how it works, how to use it, what it prod
 | [architecture.md](https://github.com/ShamikM88/open-cam-framework/wiki/architecture) | The idea, the two execution modes (authentication, billing, what stays local), the pipeline, where code ends and the model begins, and the annotated repository map |
 | [workflows.md](https://github.com/ShamikM88/open-cam-framework/wiki/workflows) | Worked synthetic examples: calibration, research, spreading, policy checking, assembly and export, review, resuming a deal |
 | [commands.md](https://github.com/ShamikM88/open-cam-framework/wiki/commands) | The slash commands: inputs, outputs, state written, failure modes, cost and security |
+| [collateral.md](https://github.com/ShamikM88/open-cam-framework/wiki/collateral) | End-to-end collateral analysis: input ownership, deterministic calculation, recorded results, workbook columns, policy ground truth and RV sensitivity |
 | [skills.md](https://github.com/ShamikM88/open-cam-framework/wiki/skills) | The analyst skills that ship with the framework: what each does and runs, what they never do, and how to use them safely |
 | [skill-design.md](https://github.com/ShamikM88/open-cam-framework/wiki/skill-design) | Skills: the taxonomy, how they are invoked, why none is input to the Maker or the Checker, the single command-and-skill inventory, the planned first tranche and what is deferred |
 | [financial-model.md](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model) | Financial terms and ratios with worked numbers, N/A and UNRESOLVABLE, covenants, the downside case, what the policy engine decides |
