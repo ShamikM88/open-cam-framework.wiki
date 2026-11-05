@@ -47,9 +47,11 @@ The active rules in this register began as Not covered with
 [issue #500](https://github.com/ShamikM88/open-cam-framework/issues/500)
 as the temporary citation and verification tracker. During #500, candidate test bodies were checked against each
 Claim; only tests whose assertions verify the whole Claim received a citation and a Covered status. The remaining
-Not covered entries each link their own gap issue, which asks for the missing test.
+Not covered entries from that audit each link their own gap issue, which asks for the missing test. The second
+batch links [issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530) for its outstanding test-citation
+verification; existing behavioural tests do not make a new rule Covered until they cite its ID.
 
-**Inventory at this revision:** 35 IDs ever issued; 32 active Covered; 0 active Not covered; 3 Withdrawn.
+**Inventory at this revision:** 41 IDs ever issued; 32 active Covered; 6 active Not covered; 3 Withdrawn.
 
 ## The `Implemented in` field
 
@@ -114,6 +116,12 @@ independently proven by the gate.
 - `R-EXPORT-004`
 - `R-EXPORT-005`
 - `R-EXPORT-006`
+- `R-SPREAD-006`
+- `R-SPREAD-007`
+- `R-EXPORT-007`
+- `R-EXPORT-008`
+- `R-STATE-005`
+- `R-STATE-006`
 
 ## Policy engine and checks (POL)
 
@@ -325,6 +333,22 @@ independently proven by the gate.
 - **Status:** Covered
 - **Tracking:** —
 
+### R-STATE-005 — Unreplaced unknown state fields survive write_state
+
+- **Claim:** An otherwise permitted `write_state()` preserves each pre-existing unknown top-level field unless the caller supplies that field in the update.
+- **Source:** [State manager and state.json](https://github.com/ShamikM88/open-cam-framework/wiki/data-model#state-manager-and-statejson).
+- **Implemented in:** `scripts/state_manager.py::_merge_and_write`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530)
+
+### R-STATE-006 — An ordinary write_state call stamps the current schema version
+
+- **Claim:** On a permitted `write_state()` call that omits `schema_version` from its supplied fields, the resulting state records the current `SCHEMA_VERSION`.
+- **Source:** [State manager and state.json](https://github.com/ShamikM88/open-cam-framework/wiki/data-model#state-manager-and-statejson).
+- **Implemented in:** `scripts/state_manager.py::_merge_and_write`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530)
+
 ## Spreading and financial calculations (SPREAD)
 
 ### R-SPREAD-001 — framework-computed figures derive from raw line items
@@ -366,6 +390,23 @@ independently proven by the gate.
 - **Implemented in:** `scripts/supplied_forecast.py::record`
 - **Status:** Covered
 - **Tracking:** —
+
+### R-SPREAD-006 — a non-positive denominator makes a computed ratio N/A
+
+- **Claim:** A framework-computed ratio with a zero or negative denominator is N/A.
+- **Source:** [N/A and UNRESOLVABLE](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model#na-and-unresolvable).
+- **Implemented in:** `scripts/spreading_builder.py::evaluate_financial_model`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530) (test citation and verification).
+
+### R-SPREAD-007 — framework spreading refuses analyst-supplied history
+
+- **Claim:** `spreading_check` refuses historical raw-period input on an analyst-supplied deal even when
+  `update_financials_source` is false.
+- **Source:** [Analyst-supplied figures](https://github.com/ShamikM88/open-cam-framework/wiki/financial-model#analyst-supplied-figures).
+- **Implemented in:** `scripts/spreading_check.py::plan_fields`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530) (test citation and verification).
 
 ## Export and rendered output (EXPORT)
 
@@ -417,3 +458,19 @@ independently proven by the gate.
 - **Status:** Covered
 - **Tracking:** —
 
+### R-EXPORT-007 — auto-saved CAM templates stay local
+
+- **Claim:** `export_deal()` writes an auto-saved CAM template under `templates/local/cam/`, never under the
+  shipped `templates/cam/`.
+- **Source:** [Confidentiality rule for new features](https://github.com/ShamikM88/open-cam-framework/blob/main/CLAUDE.md#confidentiality-rule-for-new-features).
+- **Implemented in:** `scripts/deal_export.py::export_deal`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530) (test citation and verification).
+
+### R-EXPORT-008 — an unterminated HTML comment refuses DOCX export
+
+- **Claim:** An unterminated HTML comment outside a closed fenced code block causes `docx_builder` to refuse DOCX export.
+- **Source:** [Calibrated overrides](https://github.com/ShamikM88/open-cam-framework/wiki/outputs#calibrated-overrides-templateslocal).
+- **Implemented in:** `scripts/docx_builder.py::_strip_html_comments`
+- **Status:** Not covered
+- **Tracking:** [Issue #530](https://github.com/ShamikM88/open-cam-framework/issues/530) (test citation and verification).
